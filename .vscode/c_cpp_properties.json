@@ -1,0 +1,16 @@
+
+{
+    "configurations": [
+        {
+            "name": "Emscripten",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/fourth year/semester 1/project c++/emsdk/upstream/emscripten/cache/sysroot/include"
+            ],
+            "compilerPath": "D:/fourth year/semester 1/project c++/emsdk/upstream/emscripten/em++.exe",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-clang-x64"
+        }
+    ],
+    "version": 4
+}
